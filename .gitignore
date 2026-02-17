@@ -1,0 +1,9 @@
+
+.vscode/
+sensores.db
+Raspberry-IoT
+venv/
+__pycache__/
+*.pyc
+
+
